@@ -1,6 +1,6 @@
 ## <b> COS'è UN THREAD? </b>
 <p> e' una parte di un programma che viene eseguito contemporaneamente ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
-## <b> CONCETTI BASE DEL MULTITHREADING </b>
+## <b> COS'è UN THREAD? </b>
 <p> - Più threads possono essere eseguiti nello stesso momento </p>
 <p> - I threads possono essere interrotti e hanno la possibilità di terminare in modo pulito </p>
 <p> - I threads possono essere definiti mediante una classe che implementa un'interfaccia runnable </p>
