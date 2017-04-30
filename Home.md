@@ -1,12 +1,12 @@
 ## <b> COS'è UN THREAD? </b>
 <p> e' una parte di un programma che viene eseguito contemporaneamente ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
-## <b> COS'è UN THREAD? </b>
+<b> CONCETTI BASE DEL MULTITHREADING </b>
 <p> - Più threads possono essere eseguiti nello stesso momento </p>
 <p> - I threads possono essere interrotti e hanno la possibilità di terminare in modo pulito </p>
 <p> - I threads possono essere definiti mediante una classe che implementa un'interfaccia runnable </p>
 <p> - I threads possono essere avviati in modo indipendente da quando sono stati definiti </p>
 <p> - Tramite il costruttore della classe runnable si possono passare parametri al thread </p>
-## <b> CONCETTI CHE HO IMPARATO SVOLGENDO L'ESERCIZIO TICTACTOE </b>
+<b> CONCETTI CHE HO IMPARATO SVOLGENDO L'ESERCIZIO TICTACTOE </b>
 <p> - Creazione di un thread e la partenza immediata di esso tramite il comando thread.start(). </p>
 <p> - Aspettare che tutti i threads terminino e successivamente stampare il punteggio finale utilizzando il comando thread.join(). </p>
 <p> - Modificare il tempo di "sleep" (ovvero in quanto tempo il thread si avvia) in modo che sia random utilizzando il comando [esempio: casuale=100+(int)(Math.random()*300) ] e utilizzando la libreria java.lang.Math.random. </p>
