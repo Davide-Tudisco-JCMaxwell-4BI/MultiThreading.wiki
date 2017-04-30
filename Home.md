@@ -1,6 +1,7 @@
 ## <b> COS'è UN THREAD? </b>
 <p> e' una parte di un programma che viene eseguito contemporaneamente ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
 <b> CONCETTI BASE DEL MULTITHREADING </b>
+<p> - MAIN è il thread principale da cui vengono creati e avviati tutti gli altri threads. </p>
 <p> - Più threads possono essere eseguiti nello stesso momento </p>
 <p> - I threads possono essere interrotti e hanno la possibilità di terminare in modo pulito </p>
 <p> - I threads possono essere definiti mediante una classe che implementa un'interfaccia runnable </p>
@@ -8,6 +9,7 @@
 <p> - Tramite il costruttore della classe runnable si possono passare parametri al thread </p>
 <b> CONCETTI CHE HO IMPARATO SVOLGENDO L'ESERCIZIO TICTACTOE </b>
 <p> - Creazione di un thread e la partenza immediata di esso tramite il comando thread.start(). </p>
+<p> - L'utilizzo di "static" che nel caso sia messo nella dichiarazione della variabile del thread, visualizzi non più un solo thread con accanto un valore, ma visualizzi 2 thread diversi con accanto un solo valore. In questo caso non sapremo più di che thread farà parte quel valore. </p>
 <p> - Aspettare che tutti i threads terminino e successivamente stampare il punteggio finale utilizzando il comando thread.join(). </p>
 <p> - Modificare il tempo di "sleep" (ovvero in quanto tempo il thread si avvia) in modo che sia random utilizzando il comando [esempio: casuale=100+(int)(Math.random()*300) ] e utilizzando la libreria java.lang.Math.random. </p>
 <p> - Come incrementare il punteggio quando un determinato thread capiti dopo un altro thread , tramite contatore (per incrementare il punteggio)e un operatore booleano che nel caso sia true , il contatore si incrementerà di 1 in caso contrario non succederà nulla. </p>
