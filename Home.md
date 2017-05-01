@@ -14,4 +14,4 @@
 <p> - Modificare il tempo di "sleep" (ovvero in quanto tempo il thread si avvia) in modo che sia random utilizzando il comando [esempio: casuale=100+(int)(Math.random()*300) ] e utilizzando la libreria java.lang.Math.random. </p>
 <p> - Come incrementare il punteggio quando un determinato thread capiti dopo un altro thread , tramite contatore (per incrementare il punteggio)e un operatore booleano che nel caso sia true , il contatore si incrementerà di 1 in caso contrario non succederà nulla. </p>
 ## <b> VISUALIZZAZIONE ESERCIZIO </b>
-![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)![Visualizzazione esercizio 1]
+
