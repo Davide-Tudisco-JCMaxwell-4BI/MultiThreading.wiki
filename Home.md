@@ -1,4 +1,4 @@
-## <b> COS'è UN THREAD? </b>
+![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)## <b> COS'è UN THREAD? </b>
 <p> Un thread è un filo che unito a più fili dello stesso tipo forma un fascio di fili che lavorano insieme (contemporaneamente) e costituiscono un unico programma che verrà successivamente unito ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
 <b> CONCETTI BASE DEL MULTITHREADING </b>
 <p> - MAIN è il thread principale da cui vengono creati e avviati tutti gli altri threads. </p>
@@ -13,5 +13,6 @@
 <p> - Aspettare che tutti i threads terminino e successivamente stampare il punteggio finale utilizzando il comando thread.join(). </p>
 <p> - Modificare il tempo di "sleep" (ovvero in quanto tempo il thread si avvia) in modo che sia random utilizzando il comando [esempio: casuale=100+(int)(Math.random()*300) ] e utilizzando la libreria java.lang.Math.random. </p>
 <p> - Come incrementare il punteggio quando un determinato thread capiti dopo un altro thread , tramite contatore (per incrementare il punteggio)e un operatore booleano che nel caso sia true , il contatore si incrementerà di 1 in caso contrario non succederà nulla. </p>
-## <b> VISUALIZZAZIONE ESERCIZIO </b>
+ ## <b> VISUALIZZAZIONE ESERCIZIO </b>
+![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)
 
