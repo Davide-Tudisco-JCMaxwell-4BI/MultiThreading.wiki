@@ -15,4 +15,7 @@
 <p> - Modificare il tempo di "sleep" (ovvero in quanto tempo il thread si avvia) in modo che sia random utilizzando il comando [esempio: casuale=100+(int)(Math.random()*300) ] e utilizzando la libreria java.lang.Math.random. </p>
 <p> - Come incrementare il punteggio quando un determinato thread capiti dopo un altro thread , tramite contatore (per incrementare il punteggio)e un operatore booleano che nel caso sia true , il contatore si incrementerà di 1 in caso contrario non succederà nulla. </p>
 
-
+## <b> COSè UN MONITOR? <b> 
+<p> Il monitor (semaforo) è un oggetto che fornisce delle variabili ai threads. Si sostituisce alla variabile static, e  fa si che i thread non utilizzino la stessa variabile (con il probabile conflitto) dato che più threads potrebbero accedere nello stesso momento senza controlli. Il monitor ha dei metodi che forniscono l'accesso alla variabile condivisa , questi metodi sono contraddistinti dalla parola SYNCHRONIZED, e grazie a questo metodo (SYNCHRONIZED) riusciremmo a gestire la  problematica  di accesso, estinguendo i conflitti tra i vari threads. </p>
+## <b> SYNCHRONIZED </b>
+<p> Il SYNCHRONIZED rispecchia i colori rosso e verde del semaforo proprio perchè da l'accesso ad un solo thread, e quando esso ha terminato passa l'accesso al thread seguente, riuscendo così a gestire tutti i threads. </p>
