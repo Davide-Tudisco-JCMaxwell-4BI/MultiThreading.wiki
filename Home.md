@@ -1,4 +1,4 @@
- ## <b> VISUALIZZAZIONE ESERCIZIO 1 </b>  ![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)
+![esercizio 2](http://it.tinypic.com/r/2ynkrhe/9) ## <b> VISUALIZZAZIONE ESERCIZIO 1 </b>  ![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)
 ## <b> COS'è UN THREAD? </b>
 <p> Un thread è un filo che unito a più fili dello stesso tipo forma un fascio di fili che lavorano insieme (contemporaneamente) e costituiscono un unico programma che verrà successivamente unito ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
 <b> CONCETTI BASE DEL MULTITHREADING </b>
