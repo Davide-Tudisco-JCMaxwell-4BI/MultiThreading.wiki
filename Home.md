@@ -1,5 +1,5 @@
 ## <b> VISUALIZZAZIONE ESERCIZIO 2 SENZA SYNCHRONIZED </b> <a href="https://imgbb.com/"><img src="https://image.ibb.co/kCStFv/esercizio_2_senza_sync.png" alt="esercizio_2_senza_sync" border="0"></a>
-
+<p> Noteremo che senza il synchronized i threads possono intromettersi senza che il programma se ne accorga.
 
 
 
