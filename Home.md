@@ -1,6 +1,3 @@
-![es2](https://ibb.co/gUkfvv)
-
-
 ## <b> VISUALIZZAZIONE ESERCIZIO 1 </b> ![![visualizzazione esercizio 1](http://i65.tinypic.com/25tdjzn.png)
 ## <b> COS'è UN THREAD? </b>
 <p> Un thread è un filo che unito a più fili dello stesso tipo forma un fascio di fili che lavorano insieme (contemporaneamente) e costituiscono un unico programma che verrà successivamente unito ad altre parti dello stesso programma. I threads possono collaborare, condividere risorse e comunicare fra di loro. </p>
