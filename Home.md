@@ -1,4 +1,4 @@
-![es2](<a href="https://imgbb.com/"><img src="https://image.ibb.co/mbeUoF/esercizio_2.png" alt="esercizio_2" border="0"></a><br /><a target='_blank' href='https://it.imgbb.com/'>image upload</a><br />)
+## <b> VISUALIZZAZIONE ESERCIZIO 2 </b> (<a href="https://imgbb.com/"><img src="https://image.ibb.co/mbeUoF/esercizio_2.png" alt="esercizio_2" border="0"></a><br /><a target='_blank' href='https://it.imgbb.com/'>image upload</a><br />)
 
 
 
