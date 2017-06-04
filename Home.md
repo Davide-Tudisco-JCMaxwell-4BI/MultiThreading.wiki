@@ -32,12 +32,12 @@
 <p> Il SYNCHRONIZED rispecchia i colori rosso e verde del semaforo proprio perchè da l'accesso ad un solo thread, e quando esso ha terminato passa l'accesso al thread seguente, riuscendo così a gestire tutti i threads. </p>
 ## <b> WAIT </b>
 <p> Il metodo Wait mette il thread corrente in attesa che un altro thread chiami i metodi notify o notifyAll sullo stesso oggetto. Inoltre il metodo Wait è un metodo bloccante (mette in attesa il thread) e quando esso viene  chiamato su un thread, Java sospende il metodo e lo aggiunge alla coda d’attesa dei threads. Il wait nel codice è stato utilizzato per mettere in attesa i filosofi per l'utilizzo delle forchette (dato che un filosofo per mangiare ha bisogno di 2 forchette). </p>
-## <b> NOTIFY </b>
+<b> NOTIFY </b>
 <p> Il metodo Notify ha il compito di risvegliare un thread, il thread risvegliato è casuale, e se più thread sono in
 attesa (metodo Wait), la scelta avviene in maniera arbitraria (scelta dipendente dall’implementazione della macchina
-virtuale Java.</p>
-## <b> NOTIFY ALL </b> 
+virtuale Java).</p>
+<b> NOTIFY ALL </b> 
 <p> Esattamente come Notify, ma risveglia tutti i
 threads in attesa per l’oggetto in questione. Nel codice è stato utilizzato per notificare (dire) a tutti i filosofi che le forchette erano di nuovo disponibili. </p>
-## <b> ENUM </b>
-<p> 
+<b> ENUM </b>
+<p> ENUM  può essere semplicemente pensato come un modo per vincolare una variabile a poter assumere solo un determinato set di valori (definiti dallo sviluppatore) senza ricorrere alla mediazione di costanti intere, con la possibilità di avere una classe.  Le variabili di tipo Enum definiscono un tipo di dati che può assumere un insieme limitato e fissato di valori. Nel codice viene utilizzato nella classe Azione definendo appunto delle azioni contrassegnate con dei valori (0,1,2,ecc..). Infatti viene poi utilizzato con lo switch in cui ogni case richiamerà una delle azioni definite precedentemente. </p>
