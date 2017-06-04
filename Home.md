@@ -30,3 +30,14 @@
 <p> Il monitor (semaforo) è un oggetto che fornisce delle variabili ai threads. Si sostituisce alla variabile static, e  fa si che i thread non utilizzino la stessa variabile (con il probabile conflitto) dato che più threads potrebbero accedere nello stesso momento senza controlli. Il monitor ha dei metodi che forniscono l'accesso alla variabile condivisa , questi metodi sono contraddistinti dalla parola SYNCHRONIZED, e grazie a questo metodo (SYNCHRONIZED) riusciremmo a gestire la  problematica  di accesso, estinguendo i conflitti tra i vari threads. </p>
  <b> SYNCHRONIZED </b>
 <p> Il SYNCHRONIZED rispecchia i colori rosso e verde del semaforo proprio perchè da l'accesso ad un solo thread, e quando esso ha terminato passa l'accesso al thread seguente, riuscendo così a gestire tutti i threads. </p>
+## <b> WAIT </b>
+<p> Il metodo Wait mette il thread corrente in attesa che un altro thread chiami i metodi notify o notifyAll sullo stesso oggetto. Inoltre il metodo Wait è un metodo bloccante (mette in attesa il thread) e quando esso viene  chiamato su un thread, Java sospende il metodo e lo aggiunge alla coda d’attesa dei threads. Il wait nel codice è stato utilizzato per mettere in attesa i filosofi per l'utilizzo delle forchette (dato che un filosofo per mangiare ha bisogno di 2 forchette). </p>
+## <b> NOTIFY </b>
+<p> Il metodo Notify ha il compito di risvegliare un thread, il thread risvegliato è casuale, e se più thread sono in
+attesa (metodo Wait), la scelta avviene in maniera arbitraria (scelta dipendente dall’implementazione della macchina
+virtuale Java.</p>
+## <b> NOTIFY ALL </b> 
+<p> Esattamente come Notify, ma risveglia tutti i
+threads in attesa per l’oggetto in questione. Nel codice è stato utilizzato per notificare (dire) a tutti i filosofi che le forchette erano di nuovo disponibili. </p>
+## <b> ENUM </b>
+<p> 
